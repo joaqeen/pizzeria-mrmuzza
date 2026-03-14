@@ -66,9 +66,9 @@ header {
 }
 
 .brand-text h1 {
-  font-family: russo one, static;
+  font-family:  -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
   font-size: 3rem;
-  font-weight: 600;
+  font-weight: 750;
   letter-spacing: -0.02em;
   color: #fff;
   white-space: nowrap;
